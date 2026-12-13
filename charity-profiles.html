@@ -82,7 +82,7 @@
 <script>
   /* profiles moved to profile.html: forward old links */
   (function(){
-    function fwd(){var h=location.hash.slice(1);if(/^(inreach|nevins|the-arc|special-olympics)$/.test(h))location.replace('profile.html#'+h);}
+    function fwd(){var h=location.hash.slice(1);if(/^(inreach|nevins|the-arc|special-olympics|irc|save-the-children)$/.test(h))location.replace('profile.html#'+h);}
     fwd();window.addEventListener('hashchange',fwd);
   })();
 </script>
@@ -152,6 +152,18 @@
           <span class="r-name">Special Olympics</span>
           <span class="tag">Intellectual disabilities · Worldwide</span>
           <span class="r-stat"><strong>86%</strong> to programs</span>
+          <span class="r-status vetted-label">Vetted</span>
+        </a>
+        <a class="r-card" href="profile.html#irc">
+          <span class="r-name">International Rescue Committee</span>
+          <span class="tag">Humanitarian crises &amp; refugees · Worldwide</span>
+          <span class="r-stat"><strong>87%</strong> to programs</span>
+          <span class="r-status vetted-label">Vetted</span>
+        </a>
+        <a class="r-card" href="profile.html#save-the-children">
+          <span class="r-name">Save the Children</span>
+          <span class="tag">Children in crisis · Worldwide</span>
+          <span class="r-stat"><strong>78%</strong> to programs</span>
           <span class="r-status vetted-label">Vetted</span>
         </a>
       </div>
