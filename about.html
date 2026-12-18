@@ -72,6 +72,28 @@
   .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:16px 34px;border-radius:40px;transition:background .2s,transform .15s;}
   .btn:hover{background:var(--blue-deep);transform:translateY(-2px);}
 
+  /* ===== joy·us definition pop-up ===== */
+  .def-trigger{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+    border-bottom:2px dotted rgba(226,162,62,.7);line-height:1.2;}
+  .def-trigger:hover,.def-trigger:focus-visible{border-bottom-color:var(--gold);outline:none;}
+  .def-hint{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+    background:var(--gold);color:#fff;font-size:13px;font-weight:700;font-style:italic;font-family:Georgia,serif;}
+  .def-box{border:0;border-radius:20px;padding:0;max-width:600px;width:calc(100% - 32px);color:var(--navy);
+    box-shadow:0 24px 64px rgba(11,22,40,.35);font-family:'Poppins',system-ui,Arial,sans-serif;}
+  .def-inner{padding:34px 34px 28px;}
+  .def-box::backdrop{background:rgba(11,22,40,.55);}
+  .def-close{position:absolute;top:12px;right:16px;background:none;border:0;font-size:30px;line-height:1;color:#5a6b82;cursor:pointer;}
+  .def-close:hover{color:var(--navy);}
+  .def-head{font-size:24px;margin-bottom:14px;}
+  .def-head strong{font-weight:700;}
+  .def-pron{font-size:16px;color:#5a6b82;font-weight:400;}
+  .def-senses{padding-left:1.3em;}
+  .def-senses li{font-size:16px;line-height:1.6;color:#33445c;margin-bottom:10px;}
+  .def-senses li::marker{color:var(--gold);font-weight:700;}
+  .def-senses em{color:var(--navy);}
+  .def-senses .def-ex{display:block;color:#5a6b82;margin-top:2px;}
+  .def-origin{margin-top:14px;padding-top:14px;border-top:1px solid #e6ebf3;font-size:15px;line-height:1.6;color:#33445c;}
+
   /* ===== footer ===== */
   footer{background:#0e1b2e;color:#aebbd0;padding:48px clamp(20px,5vw,64px);}
   .foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center;}
@@ -129,28 +151,26 @@
     <div class="block">
       <div class="kicker">Why Joy.us exists</div>
       <h2>A few minutes, better spent</h2>
-      <p>Most of us, myself included, spend hours scrolling short clips that leave us with nothing. Joy.us asks for a few of those minutes instead. Every two weeks we share one true story of people living in circumstances beyond their choosing: war, crisis, poverty, hunger, displacement, or a disability they were born with. We share it so you can see your own life in perspective and feel grateful for it. And we share it so you can help, through a group we have checked. If more of us gave a little of that time to helping others, the world would be a far better place.</p>
+      <p>Most of us, myself included, spend hours scrolling content. What if that time and attention, or even a fraction of it, went to something good? Joy.us asks for a few of those minutes. Every two weeks we share one true story, the Narrative, of people living in circumstances beyond their choosing: war, crisis, poverty, hunger, displacement, or a disability they were born with. We share it so you can see your own life in perspective and feel grateful for it. And we share it so you can help, through a group we have checked. If more of us gave a little of that time to helping others, the world would be a far better place. And there is real joy in that. Together, let’s Change the Narrative.</p>
     </div>
 
     <div class="block">
-      <div class="kicker">Our four words</div>
-      <h2>From a story to a gift</h2>
+      <h2><button type="button" class="def-trigger" id="defOpen" aria-haspopup="dialog" aria-controls="defBox" title="What does joy·us mean?">Joy.us<span class="def-hint" aria-hidden="true">i</span></button></h2>
       <ul class="checks">
         <li><strong>Awareness.</strong> One true story, drawn from credible reporting, about people facing what they never chose.</li>
         <li><strong>Gratitude.</strong> Their lives put your own in perspective, and you come away grateful for what you have.</li>
         <li><strong>Giving.</strong> Each story names groups working there that passed our checks, so gratitude can turn into help.</li>
-        <li><strong>Joy.</strong> The joy of knowing you helped someone who needed it.</li>
+        <li><strong>Joy.</strong> The joy of knowing your gift reached someone who needed it.</li>
       </ul>
     </div>
 
     <div class="block">
-      <div class="kicker">How it works</div>
-      <h2>One story every two weeks</h2>
-      <p>We publish one <a class="inline" href="change-the-narrative.html">Change the Narrative</a> story every two weeks, and our goal is one a week. Each story ends with the groups helping the people in it. Every one of those groups passed the checks below before we name it.</p>
+      <div class="kicker">Our reporting</div>
+      <p>We don’t write the news. We look for it. Each story starts with reporting from outlets that check their facts, and we link to the original so you can read it in full. We look hardest for the people and places that get the least coverage. And we credit the reporters and photographers who bring these stories out, many of them working at real risk to themselves.</p>
     </div>
 
     <div class="block">
-      <div class="kicker">Our standards</div>
+      <div class="kicker">Our listed charity standards</div>
       <h2>Every charity passes the same five checks</h2>
       <ol class="checks">
         <li><strong>Registered and in good standing.</strong> A 501(c)(3) whose status we confirm against IRS filings.</li>
@@ -159,8 +179,7 @@
         <li><strong>No open fraud investigation or recent governance scandal</strong> in the past two years of news.</li>
         <li><strong>It serves the people we exist for:</strong> people living in circumstances beyond their choosing, such as war, crisis, poverty, hunger, displacement, or a disability they were born with, and the caregivers who carry that weight.</li>
       </ol>
-      <p>Some charities also earn our <strong>Results Verified</strong> mark: they show donors what each gift or project did. Admitted means trustworthy. Results Verified means you’ll see where your money went.</p>
-      <p><a class="inline" href="charity-profiles.html#standards">Read the full standards</a> &nbsp;·&nbsp; <a class="inline" href="charity-profiles.html#results">See the charities that show results</a></p>
+      <p><a class="inline" href="charity-profiles.html#standards">Read the full standards</a></p>
     </div>
 
     <div class="block">
@@ -169,7 +188,7 @@
       <ul class="checks ways">
         <li><strong>On the charity’s own site:</strong> the simplest route. Your gift goes straight to them.</li>
         <li><strong>Through the story’s <a class="inline" href="https://www.daffy.org/" target="_blank" rel="noopener">Daffy</a> campaign:</strong> Daffy Charitable Fund is a donor-advised fund (EIN 86-3177440). It passes your gift on to the groups named in the story, and the campaign shows the total raised.</li>
-        <li><strong>From your own donor-advised fund:</strong> if you already give through Fidelity Charitable or Schwab’s DAFgiving360, you can grant to the same groups from there.</li>
+        <li><strong>From your own donor-advised fund:</strong> if you already give through a donor-advised fund, such as Fidelity Charitable, Schwab’s DAFgiving360, Vanguard Charitable or National Philanthropic Trust, you can grant to the same groups from there.</li>
       </ul>
       <p>Whichever you choose, the gift goes to the charity. Joy.us never handles the money.</p>
     </div>
@@ -177,7 +196,7 @@
     <div class="block">
       <div class="kicker">Where it came from</div>
       <h2>Reflection, turned into action</h2>
-      <p>Joy.us grew out of a long, documented search, a cross-faith study of what it means to live well and do good by one another. Over time that search settled into a simple conviction: reflection is only worth so much until it becomes action. Joy.us is that conviction built outward into the world.</p>
+      <p>Joy.us emanated from one question: why? Why is there anything at all, and why are we here to wonder about it? Every living thing strives to survive and to carry life on. So why do we strive to live? Asking that led us to a conclusion: we are here to do good, and should be grateful for the wonder of life. But gratitude is only worth so much until it becomes action. That is what Change the Narrative is about. Joy.us is that conviction built outward into the world.</p>
       <p>The search itself continues, openly, at <a class="inline" href="https://muse.blog">muse.blog</a>. Joy.us is where it turns into giving.</p>
     </div>
 
@@ -187,6 +206,20 @@
       <a class="btn" href="change-the-narrative.html">Read Change the Narrative</a>
     </div>
   </div>
+
+  <dialog class="def-box" id="defBox" aria-labelledby="defWord">
+    <div class="def-inner">
+    <button type="button" class="def-close" id="defClose" aria-label="Close">&times;</button>
+    <p class="def-head"><strong id="defWord">joy·us</strong> <span class="def-pron">/ˈjȯi-əs/ (sounds like “joyous”)</span></p>
+    <ol class="def-senses">
+      <li><em>adjective.</em> Full of the joy that comes from giving; said of a gift, a moment, or a person. <em class="def-ex">“Delivering those meals was the most joyus morning of my year.”</em></li>
+      <li><em>verb phrase (imperative).</em> “Joy us”: a call to bring gladness to us all by joining in generosity. <em class="def-ex">“Find someone worth helping, then joy us with the story.”</em> Uses the verb sense of joy, to gladden.</li>
+      <li><em>noun phrase.</em> Joy that belongs to all of us rather than to one person; the shared gladness of giver and receiver. <em class="def-ex">“Greatness, kindly given, is joyus.”</em></li>
+      <li><em>proper noun.</em> The platform that inspires gratitude through true stories and turns it into help for people living in circumstances beyond their choosing.</li>
+    </ol>
+    <p class="def-origin"><strong>Origin:</strong> Joy, from Old French joie, from Latin gaudium (delight). The .us ending is “us”: giver and receiver become one community.</p>
+    </div>
+  </dialog>
 
   <footer>
     <div class="foot-top">
@@ -226,6 +259,12 @@
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
   document.getElementById('yr').textContent = new Date().getFullYear();
+  var defBox = document.getElementById('defBox');
+  document.getElementById('defOpen').addEventListener('click', function(){
+    if (defBox.showModal) defBox.showModal(); else defBox.setAttribute('open','');
+  });
+  document.getElementById('defClose').addEventListener('click', function(){ defBox.close ? defBox.close() : defBox.removeAttribute('open'); });
+  defBox.addEventListener('click', function(e){ if (e.target === defBox) defBox.close(); });
 </script>
 </body>
 </html>
