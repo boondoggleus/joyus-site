@@ -77,6 +77,7 @@
   .updated{font-size:14px;color:#5a6b82;margin-bottom:clamp(32px,5vh,48px);}
   .read-link{display:inline-block;margin-top:16px;color:var(--blue);font-weight:600;font-size:17px;text-decoration:none;border-bottom:1px solid rgba(47,93,255,.35);}
   .read-link:hover{border-bottom-color:var(--blue);}
+  .read-links{display:flex;flex-wrap:wrap;gap:0 28px;}
   .give-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;max-width:760px;}
   .give-btn{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid #e2e7f0;border-radius:12px;padding:16px 18px;text-decoration:none;transition:border-color .2s,transform .12s,box-shadow .2s;}
   .give-btn:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,38,63,.08);}
@@ -153,7 +154,10 @@
     <div class="block">
       <h2>The story</h2>
       <p>Sudan’s civil war is in its fourth year. 8.6 million people are displaced inside the country and another 4.6 million have fled across its borders. 33.7 million people need humanitarian aid, about half of them children. This year, two in three child casualties were killed by armed drones. Journalist Janine di Giovanni went to the South Sudan border to report on a war most of the world has stopped looking at.</p>
-      <a class="read-link" href="https://www.vanityfair.com/story/sudan-civil-war" target="_blank" rel="noopener">Read her story in Vanity Fair →</a>
+      <div class="read-links">
+        <a class="read-link" href="https://www.vanityfair.com/story/sudan-civil-war" target="_blank" rel="noopener">Read her story in Vanity Fair →</a>
+        <a class="read-link" href="https://janinedigiovanni.substack.com/" target="_blank" rel="noopener">Follow her on Substack →</a>
+      </div>
     </div>
 
     <div class="block">
@@ -163,7 +167,7 @@
 
     <div class="block">
       <h2>How to help</h2>
-      <p>The <a class="inline" href="profile.html#irc">International Rescue Committee</a> works in Sudan and passed all <a class="inline" href="about.html#standards">five checks</a>. Give directly; joy.us never handles the money.</p>
+      <p>The <a class="inline" href="profile.html#irc">International Rescue Committee</a> works in Sudan and passed all <a class="inline" href="about.html#standards">five checks</a>.</p>
       <div class="give-grid">
         <a class="give-btn primary" href="https://www.rescue.org/article/fighting-sudan-what-you-need-know-about-crisis" target="_blank" rel="noopener">
           <span class="g-name">Give to IRC</span><span class="g-note">their Sudan response</span>
