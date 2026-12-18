@@ -87,9 +87,12 @@
   .give-btn.primary .g-note{color:#dbe4ff;}
   .callout{background:var(--mist);border-left:5px solid var(--gold);border-radius:18px;padding:clamp(26px,4vw,38px);}
   .callout h2{margin-bottom:10px;}
-  .sources{font-size:13px;line-height:1.7;color:#7d8ba3;border-top:1px solid #eef1f6;padding-top:18px;}
-  .sources a{color:#5a6b82;text-decoration:underline;text-underline-offset:3px;}
-  .sources a:hover{color:var(--navy);}
+  .source-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;}
+  .source-list li{background:#fff;border:1px solid #e2e7f0;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;}
+  .source-list .s-outlet{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7d8ba3;}
+  .source-list a{color:var(--blue);font-weight:600;font-size:17px;text-decoration:none;line-height:1.35;}
+  .source-list a:hover{text-decoration:underline;text-underline-offset:3px;}
+  .source-list .s-note{font-size:15px;line-height:1.55;color:#5a6b82;}
 
   /* ===== footer ===== */
   footer{background:#0e1b2e;color:#aebbd0;padding:48px clamp(20px,5vw,64px);}
@@ -150,7 +153,7 @@
     <div class="block">
       <h2>The story</h2>
       <p>Sudan’s civil war is in its fourth year. 8.6 million people are displaced inside the country and another 4.6 million have fled across its borders. 33.7 million people need humanitarian aid, about half of them children. This year, two in three child casualties were killed by armed drones. Journalist Janine di Giovanni went to the South Sudan border to report on a war most of the world has stopped looking at.</p>
-      <a class="read-link" href="https://janinedigiovanni.substack.com/p/the-war-the-world-allows" target="_blank" rel="noopener">Read her reporting →</a>
+      <a class="read-link" href="https://www.vanityfair.com/story/sudan-civil-war" target="_blank" rel="noopener">Read her story in Vanity Fair →</a>
     </div>
 
     <div class="block">
@@ -165,11 +168,11 @@
         <a class="give-btn primary" href="https://www.rescue.org/article/fighting-sudan-what-you-need-know-about-crisis" target="_blank" rel="noopener">
           <span class="g-name">Give to IRC</span><span class="g-note">their Sudan response</span>
         </a>
-        <a class="give-btn" href="https://www.every.org/" target="_blank" rel="noopener">
-          <span class="g-name">Give via Every.org</span><span class="g-note">0% platform fees</span>
-        </a>
         <a class="give-btn" href="https://www.daffy.org/" target="_blank" rel="noopener">
           <span class="g-name">Give via Daffy</span><span class="g-note">donor-advised fund</span>
+        </a>
+        <a class="give-btn" href="https://www.every.org/" target="_blank" rel="noopener">
+          <span class="g-name">Give via Every.org</span><span class="g-note">0% platform fees</span>
         </a>
       </div>
     </div>
@@ -179,11 +182,14 @@
       <p>This story doesn’t have a finish line yet. We’ll post what your giving did here as IRC reports from the field.</p>
     </div>
 
-    <p class="block sources">Sources:
-      <a href="https://www.unrefugees.org/news/2026/11/unhcr-and-iom-warn-millions-in-sudan-risk-losing-emergency-shelter-as-funding-runs-out/" target="_blank" rel="noopener">UNHCR and IOM, Nov 6, 2026</a> ·
-      <a href="https://news.un.org/en/story/2026/11/1168753" target="_blank" rel="noopener">UN News, Nov 6, 2026</a> ·
-      <a href="https://news.un.org/en/story/2026/11/1168771" target="_blank" rel="noopener">UN News, Nov 10, 2026</a>
-    </p>
+    <div class="block sources">
+      <h2>Sources</h2>
+      <ul class="source-list">
+        <li><span class="s-outlet">UNHCR and IOM, Nov 6, 2026</span><a href="https://www.unrefugees.org/news/2026/11/unhcr-and-iom-warn-millions-in-sudan-risk-losing-emergency-shelter-as-funding-runs-out/" target="_blank" rel="noopener">Millions in Sudan risk losing emergency shelter as funding runs out →</a><span class="s-note">Shelter supplies are running out, and aid reaches only a small share of the families whose homes were destroyed.</span></li>
+        <li><span class="s-outlet">UN News, Nov 6, 2026</span><a href="https://news.un.org/en/story/2026/11/1168753" target="_blank" rel="noopener">Sudan’s suffering is plain for all to see, say aid teams →</a><span class="s-note">Aid teams say supplies are nearly gone as winter comes for millions of displaced people with no shelter.</span></li>
+        <li><span class="s-outlet">UN News, Nov 10, 2026</span><a href="https://news.un.org/en/story/2026/11/1168771" target="_blank" rel="noopener">First ‘suicide’ drone attacks, now long-range strikes are the norm →</a><span class="s-note">UNICEF says drone strikes on power stations and water systems are cutting families off from clean water and health care.</span></li>
+      </ul>
+    </div>
   </div>
 
   <footer>
