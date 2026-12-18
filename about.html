@@ -241,7 +241,6 @@
     </div>
     <div class="foot-note">
       <span class="pledge">Awareness. Gratitude. Giving. Joy.</span>
-      <span>© <span id="yr"></span> joy.us</span>
     </div>
   </footer>
 
@@ -255,7 +254,6 @@
   }
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
-  document.getElementById('yr').textContent = new Date().getFullYear();
   var defBox = document.getElementById('defBox');
   document.getElementById('defOpen').addEventListener('click', function(){
     if (defBox.showModal) defBox.showModal(); else defBox.setAttribute('open','');

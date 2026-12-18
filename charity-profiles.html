@@ -254,7 +254,6 @@
     </div>
     <div class="foot-note">
       <span class="pledge">Awareness. Gratitude. Giving. Joy.</span>
-      <span>© <span id="yr"></span> joy.us</span>
     </div>
   </footer>
 
@@ -262,7 +261,6 @@
   var hdr=document.getElementById('hdr'),hero=document.getElementById('pageHero');
   function onScroll(){window.scrollY>hero.offsetHeight-90?hdr.classList.add('scrolled'):hdr.classList.remove('scrolled');}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-  document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
